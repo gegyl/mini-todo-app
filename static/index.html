@@ -1,0 +1,33 @@
+<!DOCTYPE html>
+<!-- 告诉浏览器：这是一个 HTML5 页面。-->
+<!-- 告诉系统这页主要是什么语言,en是English的意思--> 
+<html lang="en">
+   
+<!--head它不是页面上直接显示给用户看的主体内容，它更像是网页的“配置信息区
+这里告诉浏览器，这个网页要怎么被解释、显示、加载哪些资源”。-->
+<head>
+    <!--UTF-8 是现在最常见、最通用的一种编码方式。防止文字乱码-->
+  <meta charset="UTF-8" />
+  <!--告诉浏览器：在手机等设备上，页面宽度要按设备真实宽度来显示，不要乱缩放。
+-->
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>Mini Todo App</title>
+  <!--rel="stylesheet"表示这个链接的资源类型是：样式表. href表示资源位置 -->
+  <link rel="stylesheet" href="/static/style.css" />
+</head>
+<body>
+  <div class="container">
+    <h1>Mini Todo App</h1>
+
+    <div class="input-area">
+        <!-- placeholder="Enter a todo..." 输入框里默认显示的提示文字 -->
+      <input type="text" id="todoInput" placeholder="Enter a todo..." />
+      <button id="addBtn">Add</button>
+    </div>
+<!-- ul 表示：无序列表-->
+    <ul id="todoList"></ul>
+  </div>
+<!--加载 JavaScript 文件,也就是把 app.js 接到这个页面里。-->
+  <script src="/static/app.js"></script>
+</body>
+</html>
